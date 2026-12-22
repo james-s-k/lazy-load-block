@@ -10,6 +10,8 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 A WordPress block that loads its inner content with Ajax when scrolled into view, improving initial page load performance. DO NOT lazy load content that needs to be visible to search engines on page load, as it will damage SEO.
 
+Demo: https://charismatic-wombat-2dfd0a.instawp.xyz/
+
 == Description ==
 
 The Lazy Load Block improves page performance by deferring the loading of block content until it's needed. Built specifically for WordPress core blocks, it provides seamless lazy loading while maintaining a smooth user experience.
